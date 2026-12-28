@@ -84,7 +84,7 @@ The vanishing already holds for cubics, quartics, and quintics. It fails for qua
 - [StandardConjectures](https://github.com/BenFrohman/StandardConjectures)
 - [TateConjecture](https://github.com/BenFrohman/TateConjecture)
 - [DerivedCategories](https://github.com/BenFrohman/DerivedCategories)
-- [HODGE-DISPROOF](https://github.com/BenFrohman/HODGE-DISPROOF)
+- [hodge-counterexample-audit-schema](https://github.com/BenFrohman/hodge-counterexample-audit-schema)
 
 Do not import this statement into `Hodge.lean` as a discharge of Clay.
 
